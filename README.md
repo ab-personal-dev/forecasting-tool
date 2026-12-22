@@ -13,15 +13,11 @@ Double-click `dist/forecast.html`. It works offline and uploads nothing. Pick a 
 
 Tabs: **Forecast** (new business this quarter), **New Business Deals**, **Renewals**, **Stage map** and **Prediction Analytics**. The last two have a switch for new business, renewals and expansion.
 
-## Three-minute demo (midsize enterprise AE template)
+<img width="1223" height="888" alt="image" src="https://github.com/user-attachments/assets/6617c0c6-7fa5-4ce7-8ebd-4b1ffad67bc1" />
 
-1. **Forecast.** "It expects $393K this quarter, most likely between $298K and $493K." Point out a ≠ row, where the written playbook and the model disagree.
-2. **Open Beacon Valley Health.** It is at 62%, and the notes sound great. The economic buyer has never been contacted.
-3. **Set Economic buyer to Confirmed.** It rises to 77%. **Set it to Missing.** It falls to 35%. "That one conversation matters more than the good mood in the notes."
-4. **Select + beside Economic buyer.** Show the deal history, the expert's guess, the learned effect, and this deal's math.
-5. **Prediction Analytics.** "It beats a stage-only forecast on deals it never saw. With 800 closed deals it only ties a good expert. With 2,400 it pulls ahead."
+<img width="1269" height="849" alt="image" src="https://github.com/user-attachments/assets/3cc7c7e8-951c-469c-afe4-21a76cb285d0" />
 
-Select **Reset** before moving on. Do not select **Save** during a demo, or the starting numbers will change.
+<img width="1271" height="886" alt="image" src="https://github.com/user-attachments/assets/4dd0486e-d6c8-4df9-95bd-f6b787bab5b3" />
 
 ## Renewals add-on (one more minute)
 
