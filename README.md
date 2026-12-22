@@ -13,9 +13,15 @@ Double-click `dist/forecast.html`. It works offline and uploads nothing. Pick a 
 
 Tabs: **Forecast** (new business this quarter), **New Business Deals**, **Renewals**, **Stage map** and **Prediction Analytics**. The last two have a switch for new business, renewals and expansion.
 
+## Main View
+
 <img width="1223" height="888" alt="image" src="https://github.com/user-attachments/assets/6617c0c6-7fa5-4ce7-8ebd-4b1ffad67bc1" />
 
+## New Business Forecasting View
+
 <img width="1269" height="849" alt="image" src="https://github.com/user-attachments/assets/3cc7c7e8-951c-469c-afe4-21a76cb285d0" />
+
+## Renewal Forecasting & Prioritization View
 
 <img width="1271" height="886" alt="image" src="https://github.com/user-attachments/assets/4dd0486e-d6c8-4df9-95bd-f6b787bab5b3" />
 
