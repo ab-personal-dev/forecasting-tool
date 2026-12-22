@@ -1,0 +1,1080 @@
+{
+ "as_of": "2026-11-02",
+ "deals": [
+  {
+   "name": "Dunhill Fabrication",
+   "type": "Renewal",
+   "stage": 4,
+   "amount": 73000,
+   "close": "2026-11-08",
+   "days_in_stage": 2,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": -1,
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": 0,
+    "support": 1,
+    "rival": 1,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 1
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "value_restated": "Buyer told us directly",
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call",
+    "eb_confirm": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "training_asked",
+    "review_held",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Requested training for two new directors."
+    },
+    {
+     "source": "Chatter",
+     "text": "Business review held with the core team."
+    },
+    {
+     "source": "Chatter",
+     "text": "Great meeting, they love us!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ],
+   "plays": []
+  },
+  {
+   "name": "Crestmont Utilities",
+   "type": "Renewal",
+   "stage": 3,
+   "amount": 72000,
+   "close": "2026-11-18",
+   "days_in_stage": 17,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": 1,
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": 1,
+    "support": 1,
+    "rival": 1,
+    "paper_process": -1,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "value_restated": "Buyer confirmed on a call",
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call",
+    "paper_process": "Buyer told us directly"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "They moved to a new procurement portal, forms not sent yet."
+    },
+    {
+     "source": "Chatter",
+     "text": "Asked if the price increase is negotiable."
+    }
+   ],
+   "plays": []
+  },
+  {
+   "name": "Fairmont Title Insurance",
+   "type": "Renewal",
+   "stage": 2,
+   "amount": 78000,
+   "close": "2026-11-24",
+   "days_in_stage": 2,
+   "status": "Open",
+   "states": {
+    "eb_contact": 0,
+    "value_restated": 0,
+    "budget": 0,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": 0,
+    "support": 1,
+    "rival": 1,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "cost_cutting",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Vendor consolidation project announced."
+    },
+    {
+     "source": "Slack",
+     "text": "This one feels safe."
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Finance",
+     "buyer": "CFO",
+     "product": "Finance leader subscription",
+     "kind": "new_unit",
+     "amount": 25000,
+     "states": {
+      "budget": 1,
+      "authority": 1,
+      "need": 1,
+      "timeline": 1,
+      "econ_buyer": 1,
+      "champion": 1,
+      "poc": 1,
+      "quoted": 1
+     },
+     "evidence": {
+      "budget": "Buyer confirmed on a call",
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer confirmed on a call",
+      "econ_buyer": "Buyer confirmed on a call",
+      "champion": "Buyer confirmed on a call",
+      "poc": "Buyer confirmed on a call",
+      "quoted": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "intro_made",
+      "team_quiet",
+      "demo_seen",
+      "rep_upbeat"
+     ],
+     "notes": [
+      {
+       "source": "Chatter",
+       "text": "She connected me with the head of HR."
+      },
+      {
+       "source": "Chatter",
+       "text": "No reply from the new team since the intro."
+      },
+      {
+       "source": "Slack",
+       "text": "Two directors attended the walkthrough."
+      },
+      {
+       "source": "Slack",
+       "text": "Feels really good."
+      },
+      {
+       "source": "Chatter",
+       "text": "Sent an overview to the new team."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ingleside Medical Devices",
+   "type": "Renewal",
+   "stage": 3,
+   "amount": 51000,
+   "close": "2026-11-25",
+   "days_in_stage": 15,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": -1,
+    "budget": -1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": -1,
+    "support": -1,
+    "rival": 1,
+    "paper_process": 1,
+    "terms": 1,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "value_restated": "Buyer told us directly",
+    "budget": "Buyer told us directly",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer told us directly",
+    "support": "Buyer told us directly",
+    "rival": "Buyer confirmed on a call",
+    "paper_process": "Buyer confirmed on a call",
+    "terms": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "review_held",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "QBR completed on Tuesday."
+    },
+    {
+     "source": "Slack",
+     "text": "Great meeting, they love us!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ],
+   "plays": []
+  },
+  {
+   "name": "Ashford Community Bank",
+   "type": "Renewal",
+   "stage": 3,
+   "amount": 104000,
+   "close": "2026-11-26",
+   "days_in_stage": 5,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": 1,
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": 1,
+    "support": 1,
+    "rival": 1,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "value_restated": "Buyer confirmed on a call",
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "shared_win",
+    "review_held"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "CIO said the contract review saved them $80K."
+    },
+    {
+     "source": "Chatter",
+     "text": "Business review held with the CIO's team."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Finance",
+     "buyer": "CFO",
+     "product": "Finance leader subscription",
+     "kind": "new_unit",
+     "amount": 52000,
+     "states": {
+      "budget": 0,
+      "authority": 1,
+      "need": 1,
+      "timeline": 1,
+      "econ_buyer": 0,
+      "champion": 1,
+      "poc": 1,
+      "quoted": 0
+     },
+     "evidence": {
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer confirmed on a call",
+      "champion": "Buyer confirmed on a call",
+      "poc": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "intro_made"
+     ],
+     "notes": [
+      {
+       "source": "Slack",
+       "text": "CIO introduced us to the CFO."
+      }
+     ]
+    },
+    {
+     "team": "Current team",
+     "buyer": "Current leader",
+     "product": "Added research seats",
+     "kind": "more_products",
+     "amount": 18000,
+     "states": {
+      "budget": 1,
+      "authority": 1,
+      "need": 1,
+      "timeline": 1,
+      "econ_buyer": 1,
+      "champion": 1,
+      "poc": 0,
+      "quoted": 0
+     },
+     "evidence": {
+      "budget": "Buyer confirmed on a call",
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer confirmed on a call",
+      "econ_buyer": "Buyer confirmed on a call",
+      "champion": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "more_seats"
+     ],
+     "notes": [
+      {
+       "source": "Chatter",
+       "text": "Asked about extra seats for two new directors."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Edgewater College",
+   "type": "Renewal",
+   "stage": 3,
+   "amount": 183000,
+   "close": "2026-12-02",
+   "days_in_stage": 12,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": 1,
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": 1,
+    "support": 0,
+    "rival": 1,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 1
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "value_restated": "Buyer confirmed on a call",
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call",
+    "eb_confirm": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "shared_win",
+    "export_asked",
+    "review_held",
+    "price_asked"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "CIO said the contract review saved them $80K."
+    },
+    {
+     "source": "Slack",
+     "text": "Asked how to export all the content they saved."
+    },
+    {
+     "source": "Chatter",
+     "text": "Business review held with the core team."
+    },
+    {
+     "source": "Slack",
+     "text": "Wants a discount for a longer term."
+    },
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Supply chain",
+     "buyer": "COO",
+     "product": "Supply chain subscription",
+     "kind": "new_unit",
+     "amount": 84000,
+     "states": {
+      "budget": -1,
+      "authority": 1,
+      "need": 1,
+      "timeline": 1,
+      "econ_buyer": 0,
+      "champion": 1,
+      "poc": 0,
+      "quoted": 1
+     },
+     "evidence": {
+      "budget": "Buyer told us directly",
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer confirmed on a call",
+      "champion": "Buyer confirmed on a call",
+      "quoted": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "more_seats",
+      "demo_seen",
+      "rep_upbeat"
+     ],
+     "notes": [
+      {
+       "source": "Chatter",
+       "text": "Wants more modules next year."
+      },
+      {
+       "source": "Slack",
+       "text": "Two directors attended the walkthrough."
+      },
+      {
+       "source": "Slack",
+       "text": "Feels really good."
+      },
+      {
+       "source": "Chatter",
+       "text": "Sent an overview to the new team."
+      }
+     ]
+    },
+    {
+     "team": "Marketing",
+     "buyer": "CMO",
+     "product": "Marketing leader subscription",
+     "kind": "new_unit",
+     "amount": 72000,
+     "states": {
+      "budget": 1,
+      "authority": 1,
+      "need": 1,
+      "timeline": 1,
+      "econ_buyer": 0,
+      "champion": 1,
+      "poc": 0,
+      "quoted": 1
+     },
+     "evidence": {
+      "budget": "Buyer confirmed on a call",
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer confirmed on a call",
+      "champion": "Buyer confirmed on a call",
+      "quoted": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "demo_seen"
+     ],
+     "notes": [
+      {
+       "source": "Chatter",
+       "text": "Two directors attended the walkthrough."
+      },
+      {
+       "source": "Chatter",
+       "text": "Sent an overview to the new team."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bayline Health Network",
+   "type": "Renewal",
+   "stage": 1,
+   "amount": 126000,
+   "close": "2026-12-17",
+   "days_in_stage": 20,
+   "status": "Open",
+   "states": {
+    "eb_contact": 0,
+    "value_restated": 0,
+    "budget": 0,
+    "authority": 0,
+    "need": 0,
+    "timeline": 0,
+    "champion": 1,
+    "adoption": 0,
+    "support": 1,
+    "rival": 0,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "champion": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Great meeting, the CISO's team loves the research!"
+    },
+    {
+     "source": "Chatter",
+     "text": "CISO says renewal is a formality. Have not heard from the CIO this year."
+    },
+    {
+     "source": "Chatter",
+     "text": "New CIO starts in December."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Human resources",
+     "buyer": "CHRO",
+     "product": "HR leader subscription",
+     "kind": "new_unit",
+     "amount": 48000,
+     "states": {
+      "budget": 0,
+      "authority": 0,
+      "need": 1,
+      "timeline": 0,
+      "econ_buyer": 0,
+      "champion": 0,
+      "poc": 0,
+      "quoted": 0
+     },
+     "evidence": {
+      "need": "Buyer confirmed on a call"
+     },
+     "signals": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "name": "Longmeadow Credit Union",
+   "type": "Renewal",
+   "stage": 2,
+   "amount": 33000,
+   "close": "2026-12-21",
+   "days_in_stage": 5,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": 1,
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": 1,
+    "support": 1,
+    "rival": 0,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "value_restated": "Buyer confirmed on a call",
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Current team",
+     "buyer": "Current leader",
+     "product": "Executive advisory",
+     "kind": "more_products",
+     "amount": 8000,
+     "states": {
+      "budget": 1,
+      "authority": 1,
+      "need": 1,
+      "timeline": 1,
+      "econ_buyer": 1,
+      "champion": 0,
+      "poc": 1,
+      "quoted": 1
+     },
+     "evidence": {
+      "budget": "Buyer confirmed on a call",
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer confirmed on a call",
+      "econ_buyer": "Buyer confirmed on a call",
+      "poc": "Buyer confirmed on a call",
+      "quoted": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "intro_made",
+      "more_seats",
+      "roadmap_asked"
+     ],
+     "notes": [
+      {
+       "source": "Slack",
+       "text": "She connected me with the head of HR."
+      },
+      {
+       "source": "Slack",
+       "text": "Wants more modules next year."
+      },
+      {
+       "source": "Slack",
+       "text": "Asked for the product roadmap."
+      },
+      {
+       "source": "Chatter",
+       "text": "Sent an overview to the new team."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kensington Chemicals",
+   "type": "Renewal",
+   "stage": 1,
+   "amount": 54000,
+   "close": "2027-01-04",
+   "days_in_stage": 7,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": 0,
+    "budget": -1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "champion": 1,
+    "adoption": -1,
+    "support": 1,
+    "rival": 0,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "budget": "Buyer told us directly",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer told us directly",
+    "support": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "shared_win",
+    "review_held"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Expert call saved them 3 weeks on vendor selection."
+    },
+    {
+     "source": "Chatter",
+     "text": "Business review held with the core team."
+    },
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Human resources",
+     "buyer": "CHRO",
+     "product": "HR leader subscription",
+     "kind": "new_unit",
+     "amount": 24000,
+     "states": {
+      "budget": 1,
+      "authority": 0,
+      "need": 1,
+      "timeline": -1,
+      "econ_buyer": -1,
+      "champion": -1,
+      "poc": 0,
+      "quoted": 0
+     },
+     "evidence": {
+      "budget": "Buyer confirmed on a call",
+      "need": "Buyer confirmed on a call",
+      "timeline": "Buyer told us directly",
+      "econ_buyer": "Buyer told us directly",
+      "champion": "Buyer told us directly"
+     },
+     "signals": [],
+     "notes": [
+      {
+       "source": "Chatter",
+       "text": "Added two contacts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marbury Homebuilders",
+   "type": "Renewal",
+   "stage": 0,
+   "amount": 108000,
+   "close": "2027-01-28",
+   "days_in_stage": 29,
+   "status": "Open",
+   "states": {
+    "eb_contact": 0,
+    "value_restated": -1,
+    "budget": 0,
+    "authority": 0,
+    "need": 1,
+    "timeline": 0,
+    "champion": 0,
+    "adoption": 0,
+    "support": 0,
+    "rival": 0,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "value_restated": "Buyer told us directly",
+    "need": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "This one feels safe."
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ],
+   "plays": []
+  },
+  {
+   "name": "Hawthorne Freight Lines",
+   "type": "Renewal",
+   "stage": 1,
+   "amount": 84000,
+   "close": "2027-02-02",
+   "days_in_stage": 19,
+   "status": "Open",
+   "states": {
+    "eb_contact": 1,
+    "value_restated": 0,
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 0,
+    "champion": 1,
+    "adoption": 1,
+    "support": 0,
+    "rival": 1,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "eb_contact": "Buyer confirmed on a call",
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "adoption": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "training_asked",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Booked another training session for the security team."
+    },
+    {
+     "source": "Slack",
+     "text": "This one feels safe."
+    },
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Security",
+     "buyer": "CISO",
+     "product": "Security leader subscription",
+     "kind": "new_unit",
+     "amount": 28000,
+     "states": {
+      "budget": 1,
+      "authority": 1,
+      "need": -1,
+      "timeline": 1,
+      "econ_buyer": 0,
+      "champion": 0,
+      "poc": 0,
+      "quoted": 0
+     },
+     "evidence": {
+      "budget": "Buyer confirmed on a call",
+      "authority": "Buyer confirmed on a call",
+      "need": "Buyer told us directly",
+      "timeline": "Buyer confirmed on a call"
+     },
+     "signals": [
+      "rep_upbeat"
+     ],
+     "notes": [
+      {
+       "source": "Slack",
+       "text": "Great call, they want everything!"
+      },
+      {
+       "source": "Chatter",
+       "text": "Added two contacts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Juniper Hills County",
+   "type": "Renewal",
+   "stage": 0,
+   "amount": 49000,
+   "close": "2027-02-07",
+   "days_in_stage": 28,
+   "status": "Open",
+   "states": {
+    "eb_contact": 0,
+    "value_restated": 0,
+    "budget": 0,
+    "authority": 1,
+    "need": 0,
+    "timeline": 0,
+    "champion": 1,
+    "adoption": 0,
+    "support": -1,
+    "rival": 0,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "authority": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "support": "Buyer told us directly"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ],
+   "plays": [
+    {
+     "team": "Supply chain",
+     "buyer": "COO",
+     "product": "Supply chain subscription",
+     "kind": "new_unit",
+     "amount": 15000,
+     "states": {
+      "budget": 0,
+      "authority": 1,
+      "need": 0,
+      "timeline": 0,
+      "econ_buyer": -1,
+      "champion": 1,
+      "poc": 0,
+      "quoted": 0
+     },
+     "evidence": {
+      "authority": "Buyer confirmed on a call",
+      "econ_buyer": "Buyer told us directly",
+      "champion": "Buyer confirmed on a call"
+     },
+     "signals": [],
+     "notes": [
+      {
+       "source": "Chatter",
+       "text": "Sent an overview to the new team."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Greenfield Produce",
+   "type": "Renewal",
+   "stage": 1,
+   "amount": 49000,
+   "close": "2027-02-16",
+   "days_in_stage": 27,
+   "status": "Open",
+   "states": {
+    "eb_contact": 0,
+    "value_restated": 0,
+    "budget": -1,
+    "authority": 1,
+    "need": -1,
+    "timeline": 1,
+    "champion": 0,
+    "adoption": 1,
+    "support": 1,
+    "rival": 1,
+    "paper_process": -1,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "budget": "Buyer told us directly",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer told us directly",
+    "timeline": "Buyer confirmed on a call",
+    "adoption": "Buyer confirmed on a call",
+    "support": "Buyer confirmed on a call",
+    "rival": "Buyer confirmed on a call",
+    "paper_process": "Buyer told us directly"
+   },
+   "signals": [
+    "cost_cutting",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Vendor consolidation project announced."
+    },
+    {
+     "source": "Chatter",
+     "text": "This one feels safe."
+    },
+    {
+     "source": "Chatter",
+     "text": "Agenda shared for the next check-in."
+    }
+   ],
+   "plays": []
+  },
+  {
+   "name": "Newcastle Paper Mills",
+   "type": "Renewal",
+   "stage": 0,
+   "amount": 58000,
+   "close": "2027-04-18",
+   "days_in_stage": 23,
+   "status": "Open",
+   "states": {
+    "eb_contact": 0,
+    "value_restated": 0,
+    "budget": -1,
+    "authority": 0,
+    "need": 0,
+    "timeline": 0,
+    "champion": 0,
+    "adoption": 0,
+    "support": 0,
+    "rival": 0,
+    "paper_process": 0,
+    "terms": 0,
+    "eb_confirm": 0
+   },
+   "evidence": {
+    "budget": "Buyer told us directly"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ],
+   "plays": []
+  }
+ ]
+}

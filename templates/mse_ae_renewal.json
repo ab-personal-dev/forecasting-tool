@@ -1,0 +1,26 @@
+{
+  "extends": "generic_renewal",
+  "id": "mse_ae_renewal",
+  "synthetic_note": "Customers are fictional. Contract values and renewal rates are assumptions, not figures from any company.",
+  "stages": {
+    "consult": { "exit": "You have met the leader about next year's priorities and are in direct contact with the economic buyer." },
+    "value": { "exit": "The leader confirmed what the subscription helped them decide, save or avoid, restated in BANT terms. Other functions explored, each with their own BANT." },
+    "exp_poc": { "exit": "Optional. A value session for another function leader, or for an added product, judged against agreed criteria." }
+  },
+  "items": {
+    "eb_contact": { "ask": "Before the renewal, can we take 20 minutes on the decisions you face next year?" },
+    "value_restated": { "ask": "Which decision went better because of the research or an expert call, and what was that worth?" },
+    "budget": { "ask": "Is the subscription already in next year's plan, and in whose budget?" },
+    "need": { "confirmed": "The leader named the initiative they will use the subscription for next year.", "missing": "The initiative ended and nothing replaced it.", "ask": "Which initiative next year would you want research or an expert call on first?" },
+    "champion": { "who": "Function leader or their deputy" },
+    "adoption": { "name": "Research and expert calls used", "confirmed": "The leader and team read research or book expert calls most months.", "missing": "Seats are idle, or no expert call has been booked this term.", "ask": "Who on your team used the research or booked an expert call this quarter?", "aliases": ["usage", "adoption", "engagement", "usage health", "health score"] },
+    "support": { "name": "Service issues settled", "confirmed": "No complaint about access, experts or service is open.", "missing": "A complaint about access, experts or service is unresolved." },
+    "rival": { "confirmed": "The leader is not comparing other advisers, consultants or peer groups.", "missing": "The leader is reviewing other advisers, consultants or peer groups.", "ask": "Are you comparing this with a consultant or peer group before you renew?" }
+  },
+  "signals": {
+    "shared_win": { "examples": ["CIO said the contract review saved them $80K.", "Expert call saved them 3 weeks on vendor selection."] },
+    "training_asked": { "name": "Asked for onboarding for new team members", "examples": ["Requested training for two new directors.", "Booked another training session for the security team."] },
+    "sponsor_change": { "examples": ["New CIO starts in December.", "There is a new CFO as of last week."] },
+    "export_asked": { "name": "Asked how to export saved research", "examples": ["Asked how to export all the content they saved."] }
+  }
+}

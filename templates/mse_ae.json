@@ -1,0 +1,35 @@
+{
+  "extends": "generic",
+  "id": "mse_ae",
+  "name": "Midsize enterprise AE (research and advisory)",
+  "blurb": "For an account executive selling research and advisory subscriptions to C-level leaders at midsize companies.",
+  "synthetic_note": "Accounts are fictional. Deal sizes, sales cycles and win rates are assumptions, not figures from any company.",
+  "stages": {
+    "first_meeting": { "exit": "Intro call booked with a C-level or function leader." },
+    "qualified": { "exit": "First meeting held, and BANT covered or a next meeting scheduled around the leader's priorities." },
+    "poc": { "exit": "Value session: a guided research walkthrough or expert call on one live priority, judged against agreed criteria." },
+    "pricing": { "exit": "Subscription proposal shared. Verbal confirmation from the economic buyer and a mutual close plan." },
+    "legal": { "exit": "Service agreement, NDA and buyer procurement authorization." }
+  },
+  "items": {
+    "budget": { "confirmed": "The leader has named the budget line that would fund the subscription.", "ask": "Which budget line would fund this, and what else is competing for it?" },
+    "authority": { "ask": "Can you sign for a subscription this size, or does the CFO or CEO also approve?" },
+    "need": { "confirmed": "The leader has named the initiative or decision they need help with.", "ask": "Which decision this year would you most want a second opinion on?" },
+    "timeline": { "ask": "When do you have to make that decision, and when would you need support in place?" },
+    "econ_buyer": { "ask": "Can we walk through funding, sign-off, priorities and timing together so I have it right?" },
+    "pain": { "confirmed": "The leader has put a cost on getting the decision wrong or late.", "ask": "What does it cost if this initiative slips a quarter or picks the wrong vendor?" },
+    "metrics": { "confirmed": "The leader agreed what the subscription must save, speed up or prevent.", "ask": "What would this need to save or speed up in year one to be an easy renewal?" },
+    "champion": { "who": "Function leader or their deputy", "ask": "Would you make the case to your CFO, and can we draft it together?" },
+    "competition": { "confirmed": "The leader has compared you with other advisers, consultants, peers and doing nothing, and prefers you.", "ask": "Where do you get this advice today, and what is missing from it?" },
+    "decision_criteria": { "confirmed": "The leader agreed in writing what the value session has to show.", "ask": "What would you need to walk away with from the session to say yes?" },
+    "paper_process": { "who": "Procurement, legal and finance" }
+  },
+  "signals": {
+    "exec_joined": { "name": "Second executive joined a call", "examples": ["CFO joined to hear how the CIO would use it.", "COO attended the value session.", "CEO joined for the summary."] },
+    "redlines_back": { "examples": ["Redlines came back on the service agreement.", "Counsel returned the contract with two edits."] },
+    "champion_quiet": { "examples": ["No response from the CIO since the value session.", "Contact went quiet after budget season started."] },
+    "budget_freeze": { "examples": ["Spending freeze on new subscriptions until January.", "New CEO started and there is a reorg under way."] },
+    "many_attendees": { "examples": ["Six people from their side on the value session."] },
+    "rival_named": { "examples": ["Also considering a boutique consulting firm.", "Still evaluating a peer network membership."] }
+  }
+}

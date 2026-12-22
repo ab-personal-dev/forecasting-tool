@@ -1,0 +1,1162 @@
+{
+ "as_of": "2026-11-02",
+ "deals": [
+  {
+   "name": "Alder Freight",
+   "type": "New logo",
+   "stage": 4,
+   "amount": 84000,
+   "close": "2026-11-26",
+   "days_in_stage": 9,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 0,
+    "decision_criteria": 1,
+    "decision_process": 1,
+    "paper_process": 1,
+    "mutual_plan": 1,
+    "eb_commit": 1
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call",
+    "decision_process": "Buyer confirmed on a call",
+    "paper_process": "Buyer confirmed on a call",
+    "mutual_plan": "Buyer confirmed on a call",
+    "eb_commit": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined",
+    "redlines_back"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "CFO joined the pricing call and confirmed the amount."
+    },
+    {
+     "source": "Slack",
+     "text": "Redlines came back from their counsel, only two edits."
+    },
+    {
+     "source": "Chatter",
+     "text": "Close plan agreed. Signature planned for the week of November 23."
+    }
+   ]
+  },
+  {
+   "name": "Birchline Foods",
+   "type": "New logo",
+   "stage": 3,
+   "amount": 126000,
+   "close": "2026-12-10",
+   "days_in_stage": 11,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Great call today, they loved the POC results!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Champion says the VP will be fine with the price. Have not spoken to the VP yet."
+    },
+    {
+     "source": "Chatter",
+     "text": "They are also evaluating Northbeam."
+    }
+   ]
+  },
+  {
+   "name": "Copperfield Labs",
+   "type": "New logo",
+   "stage": 2,
+   "amount": 58000,
+   "close": "2026-12-17",
+   "days_in_stage": 66,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": -1,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 0,
+    "champion": 1,
+    "competition": 0,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer told us directly",
+    "pain": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "close_pushed"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Close date slipped out again, now December."
+    },
+    {
+     "source": "Slack",
+     "text": "No reply from our champion in two weeks."
+    },
+    {
+     "source": "Slack",
+     "text": "Heard there is a spending freeze until next quarter."
+    }
+   ]
+  },
+  {
+   "name": "Dunmore Energy",
+   "type": "New logo",
+   "stage": 0,
+   "amount": 49000,
+   "close": "2027-05-02",
+   "days_in_stage": 1,
+   "status": "Open",
+   "states": {
+    "budget": 0,
+    "authority": 0,
+    "need": 0,
+    "timeline": 0,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 0,
+    "competition": -1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "competition": "Buyer told us directly"
+   },
+   "signals": [
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Great call today, they loved it!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Updated the opportunity record."
+    }
+   ]
+  },
+  {
+   "name": "Eastgate Health",
+   "type": "New logo",
+   "stage": 0,
+   "amount": 101000,
+   "close": "2027-02-09",
+   "days_in_stage": 1,
+   "status": "Open",
+   "states": {
+    "budget": -1,
+    "authority": 0,
+    "need": 0,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 0,
+    "metrics": 0,
+    "champion": 0,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer told us directly",
+    "timeline": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "CFO joined the last ten minutes and asked about rollout."
+    },
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ]
+  },
+  {
+   "name": "Fennel Retail",
+   "type": "New logo",
+   "stage": 1,
+   "amount": 20000,
+   "close": "2027-02-20",
+   "days_in_stage": 19,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": -1,
+    "champion": 1,
+    "competition": 0,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 1,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer told us directly",
+    "champion": "Buyer confirmed on a call",
+    "paper_process": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "rival_named"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Still talking to one other vendor."
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "Granite Mutual",
+   "type": "New logo",
+   "stage": 1,
+   "amount": 64000,
+   "close": "2027-05-27",
+   "days_in_stage": 9,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": -1,
+    "need": -1,
+    "timeline": 1,
+    "econ_buyer": -1,
+    "pain": 1,
+    "metrics": 0,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer told us directly",
+    "need": "Buyer told us directly",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer told us directly",
+    "pain": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "rival_named",
+    "many_attendees"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Mentioned they are also evaluating Northbeam."
+    },
+    {
+     "source": "Chatter",
+     "text": "7 stakeholders attended the workshop."
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "Harborview Hotels",
+   "type": "New logo",
+   "stage": 1,
+   "amount": 46000,
+   "close": "2027-02-18",
+   "days_in_stage": 6,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": -1,
+    "metrics": 0,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "pain": "Buyer told us directly",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Feels really good, should be a quick one."
+    },
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "Inkwell Media",
+   "type": "New logo",
+   "stage": 1,
+   "amount": 108000,
+   "close": "2027-02-09",
+   "days_in_stage": 8,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 0,
+    "need": 0,
+    "timeline": 1,
+    "econ_buyer": -1,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 0,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer told us directly",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Left a voicemail, will try again tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "Juniper Dental Group",
+   "type": "New logo",
+   "stage": 2,
+   "amount": 60000,
+   "close": "2027-01-15",
+   "days_in_stage": 4,
+   "status": "Open",
+   "states": {
+    "budget": 0,
+    "authority": 1,
+    "need": 0,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": -1,
+    "decision_criteria": 1,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "authority": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer told us directly",
+    "decision_criteria": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "champion_quiet",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "Still unresponsive after three follow-ups."
+    },
+    {
+     "source": "Slack",
+     "text": "Great call today, they loved it!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Prep call set for Thursday."
+    }
+   ]
+  },
+  {
+   "name": "Kestrel Robotics",
+   "type": "New logo",
+   "stage": 2,
+   "amount": 20000,
+   "close": "2027-02-13",
+   "days_in_stage": 8,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 0,
+    "econ_buyer": 0,
+    "pain": 0,
+    "metrics": 1,
+    "champion": 0,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "close_pushed",
+    "many_attendees"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "They moved the review back two weeks."
+    },
+    {
+     "source": "Slack",
+     "text": "Six people from their side on the demo."
+    },
+    {
+     "source": "Chatter",
+     "text": "Added two contacts from the kickoff."
+    }
+   ]
+  },
+  {
+   "name": "Lakeshore Credit",
+   "type": "New logo",
+   "stage": 2,
+   "amount": 51000,
+   "close": "2027-02-01",
+   "days_in_stage": 20,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 0,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined",
+    "champion_quiet",
+    "close_pushed",
+    "security_review",
+    "many_attendees"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "CFO joined the last ten minutes and asked about rollout."
+    },
+    {
+     "source": "Slack",
+     "text": "No reply from our champion in two weeks."
+    },
+    {
+     "source": "Slack",
+     "text": "Close date slipped out again."
+    },
+    {
+     "source": "Slack",
+     "text": "Their security review starts Monday."
+    },
+    {
+     "source": "Slack",
+     "text": "Six people from their side on the demo."
+    },
+    {
+     "source": "Chatter",
+     "text": "Shared the updated deck with the team."
+    }
+   ]
+  },
+  {
+   "name": "Marlowe Textiles",
+   "type": "New logo",
+   "stage": 3,
+   "amount": 11000,
+   "close": "2026-12-12",
+   "days_in_stage": 10,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": 0,
+    "champion": -1,
+    "competition": -1,
+    "decision_criteria": 1,
+    "decision_process": 0,
+    "paper_process": -1,
+    "mutual_plan": 1,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "champion": "Buyer told us directly",
+    "competition": "Buyer told us directly",
+    "decision_criteria": "Buyer confirmed on a call",
+    "paper_process": "Buyer told us directly",
+    "mutual_plan": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined",
+    "pricing_asked",
+    "rival_named",
+    "rep_upbeat",
+    "many_attendees"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Executive sponsor joined the call and stayed for questions."
+    },
+    {
+     "source": "Slack",
+     "text": "Asked whether a multi-year discount is available."
+    },
+    {
+     "source": "Slack",
+     "text": "Mentioned they are also evaluating Northbeam."
+    },
+    {
+     "source": "Chatter",
+     "text": "Feels really good, should be a quick one."
+    },
+    {
+     "source": "Chatter",
+     "text": "7 stakeholders attended the workshop."
+    },
+    {
+     "source": "Chatter",
+     "text": "Added two contacts from the kickoff."
+    }
+   ]
+  },
+  {
+   "name": "Northfork Dairy",
+   "type": "New logo",
+   "stage": 3,
+   "amount": 28000,
+   "close": "2026-12-10",
+   "days_in_stage": 12,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 0,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 1,
+    "paper_process": 1,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_process": "Buyer confirmed on a call",
+    "paper_process": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined",
+    "security_review",
+    "pricing_asked",
+    "rival_named",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Slack",
+     "text": "VP Ops attended today's session."
+    },
+    {
+     "source": "Chatter",
+     "text": "Their security review starts Monday."
+    },
+    {
+     "source": "Chatter",
+     "text": "Wants to see better pricing at 200 seats."
+    },
+    {
+     "source": "Chatter",
+     "text": "Still talking to one other vendor."
+    },
+    {
+     "source": "Chatter",
+     "text": "Great call today, they loved it!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ]
+  },
+  {
+   "name": "Orchard Learning",
+   "type": "New logo",
+   "stage": 4,
+   "amount": 121000,
+   "close": "2026-11-24",
+   "days_in_stage": 7,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 1,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 1
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call",
+    "decision_process": "Buyer confirmed on a call",
+    "eb_commit": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined",
+    "champion_quiet",
+    "security_review",
+    "rival_named",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "VP Ops attended today's session."
+    },
+    {
+     "source": "Chatter",
+     "text": "No reply from our champion in two weeks."
+    },
+    {
+     "source": "Slack",
+     "text": "Security questionnaire arrived, 140 questions."
+    },
+    {
+     "source": "Slack",
+     "text": "Mentioned they are also evaluating Northbeam."
+    },
+    {
+     "source": "Slack",
+     "text": "Feels really good, should be a quick one."
+    },
+    {
+     "source": "Chatter",
+     "text": "Prep call set for Thursday."
+    }
+   ]
+  },
+  {
+   "name": "Pinecrest Senior Living",
+   "type": "New logo",
+   "stage": 5,
+   "amount": 26000,
+   "close": "2026-11-08",
+   "days_in_stage": 2,
+   "status": "Open",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 1,
+    "paper_process": 1,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call",
+    "decision_process": "Buyer confirmed on a call",
+    "paper_process": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "exec_joined",
+    "security_review",
+    "pricing_asked",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "CFO joined the last ten minutes and asked about rollout."
+    },
+    {
+     "source": "Slack",
+     "text": "Their security review starts Monday."
+    },
+    {
+     "source": "Slack",
+     "text": "Asked whether a multi-year discount is available."
+    },
+    {
+     "source": "Chatter",
+     "text": "Feels really good, should be a quick one."
+    },
+    {
+     "source": "Chatter",
+     "text": "Updated the opportunity record."
+    }
+   ]
+  },
+  {
+   "name": "Quarry Materials",
+   "type": "New logo",
+   "stage": 1,
+   "amount": 71000,
+   "close": "2027-03-09",
+   "days_in_stage": 2,
+   "status": "Re-Engage",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 0,
+    "metrics": 1,
+    "champion": 0,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "close_pushed"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Signature pushed to next month."
+    },
+    {
+     "source": "Chatter",
+     "text": "Added two contacts from the kickoff."
+    }
+   ]
+  },
+  {
+   "name": "Redwing Outfitters",
+   "type": "New logo",
+   "stage": 2,
+   "amount": 39000,
+   "close": "2027-02-18",
+   "days_in_stage": 20,
+   "status": "Re-Engage",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": 1,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 1
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call",
+    "eb_commit": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "champion_quiet",
+    "close_pushed",
+    "many_attendees"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "No reply from our champion in two weeks."
+    },
+    {
+     "source": "Chatter",
+     "text": "They moved the review back two weeks."
+    },
+    {
+     "source": "Chatter",
+     "text": "7 stakeholders attended the workshop."
+    },
+    {
+     "source": "Chatter",
+     "text": "Sent recap and next steps."
+    }
+   ]
+  },
+  {
+   "name": "Saltbox Homes",
+   "type": "New logo",
+   "stage": 3,
+   "amount": 41000,
+   "close": "2026-11-26",
+   "days_in_stage": 2,
+   "status": "Re-Engage",
+   "states": {
+    "budget": 0,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 0,
+    "pain": 1,
+    "metrics": 0,
+    "champion": 1,
+    "competition": 1,
+    "decision_criteria": 1,
+    "decision_process": 1,
+    "paper_process": -1,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "champion": "Buyer confirmed on a call",
+    "competition": "Buyer confirmed on a call",
+    "decision_criteria": "Buyer confirmed on a call",
+    "decision_process": "Buyer confirmed on a call",
+    "paper_process": "Buyer told us directly"
+   },
+   "signals": [
+    "exec_joined",
+    "champion_quiet",
+    "close_pushed",
+    "rival_named",
+    "rep_upbeat"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "CFO joined the last ten minutes and asked about rollout."
+    },
+    {
+     "source": "Chatter",
+     "text": "Still unresponsive after three follow-ups."
+    },
+    {
+     "source": "Slack",
+     "text": "Signature pushed to next month."
+    },
+    {
+     "source": "Chatter",
+     "text": "Still talking to one other vendor."
+    },
+    {
+     "source": "Chatter",
+     "text": "Great call today, they loved it!"
+    },
+    {
+     "source": "Chatter",
+     "text": "Shared the updated deck with the team."
+    }
+   ]
+  },
+  {
+   "name": "Tidewater Marine",
+   "type": "New logo",
+   "stage": 2,
+   "amount": 35000,
+   "close": "2027-01-15",
+   "days_in_stage": 28,
+   "status": "Omitted",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": 1,
+    "pain": 1,
+    "metrics": 1,
+    "champion": -1,
+    "competition": -1,
+    "decision_criteria": 0,
+    "decision_process": 1,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer confirmed on a call",
+    "pain": "Buyer confirmed on a call",
+    "metrics": "Buyer confirmed on a call",
+    "champion": "Buyer told us directly",
+    "competition": "Buyer told us directly",
+    "decision_process": "Buyer confirmed on a call"
+   },
+   "signals": [
+    "rep_upbeat",
+    "many_attendees"
+   ],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Great call today, they loved it!"
+    },
+    {
+     "source": "Slack",
+     "text": "Six people from their side on the demo."
+    },
+    {
+     "source": "Chatter",
+     "text": "Shared the updated deck with the team."
+    }
+   ]
+  },
+  {
+   "name": "Umber Coffee",
+   "type": "New logo",
+   "stage": 1,
+   "amount": 235000,
+   "close": "2027-02-03",
+   "days_in_stage": 9,
+   "status": "Omitted",
+   "states": {
+    "budget": 1,
+    "authority": 1,
+    "need": 1,
+    "timeline": 1,
+    "econ_buyer": -1,
+    "pain": 1,
+    "metrics": 0,
+    "champion": -1,
+    "competition": 1,
+    "decision_criteria": 0,
+    "decision_process": 0,
+    "paper_process": 0,
+    "mutual_plan": 0,
+    "eb_commit": 0
+   },
+   "evidence": {
+    "budget": "Buyer confirmed on a call",
+    "authority": "Buyer confirmed on a call",
+    "need": "Buyer confirmed on a call",
+    "timeline": "Buyer confirmed on a call",
+    "econ_buyer": "Buyer told us directly",
+    "pain": "Buyer confirmed on a call",
+    "champion": "Buyer told us directly",
+    "competition": "Buyer confirmed on a call"
+   },
+   "signals": [],
+   "notes": [
+    {
+     "source": "Chatter",
+     "text": "Prep call set for Thursday."
+    }
+   ]
+  }
+ ]
+}

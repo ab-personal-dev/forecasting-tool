@@ -1,0 +1,142 @@
+{
+ "repeats": 100,
+ "coverage": 0.77875,
+ "lowest_coverage": [
+  [
+   "timeline confirmed",
+   0.71
+  ],
+  [
+   "budget confirmed",
+   0.73
+  ],
+  [
+   "need missing",
+   0.74
+  ],
+  [
+   "authority missing",
+   0.75
+  ]
+ ],
+ "weight_error": {
+  "expert": 0.18762080160793265,
+  "fitted": 0.17715330605349947
+ },
+ "beats_stage": 1.0,
+ "beats_expert": 0.97,
+ "avg_gap_stage": -0.04073765551306007,
+ "avg_gap_expert": -0.008293908279167877,
+ "true_weights": [
+  0.2873916835158433,
+  0.13717319964687447,
+  0.3458261093881777,
+  0.23290179027739125,
+  0.51564794926024,
+  0.5213208595261778,
+  0.7874077368109456,
+  0.8262203194135386,
+  -0.9104594311794925,
+  -0.6858703240165335,
+  -0.9791931596136199,
+  -0.777586305319873,
+  -0.924547516043784,
+  -0.7876921643290891,
+  -1.1047701897776365,
+  -1.118070907170152
+ ],
+ "true_signals": [
+  -0.3663850209490914,
+  0.39883152261300786,
+  0.6501382438624073,
+  0.537821463667255,
+  -0.7026754280468193,
+  -0.8592541436069365,
+  -0.0467710644157004,
+  0.013152842733658018,
+  0.00039316137054790985
+ ],
+ "most_wrong_expert": [
+  {
+   "name": "quoted confirmed",
+   "true": 0.8262203194135386,
+   "expert": 1.299282984130261,
+   "fitted": 0.8204706228520366
+  },
+  {
+   "name": "poc confirmed",
+   "true": 0.7874077368109456,
+   "expert": 1.0986122886681098,
+   "fitted": 0.7297899210286662
+  },
+  {
+   "name": "timeline missing",
+   "true": -0.777586305319873,
+   "expert": -0.48701497507227187,
+   "fitted": -0.7644542272922153
+  },
+  {
+   "name": "econ_buyer confirmed",
+   "true": 0.51564794926024,
+   "expert": 0.7758388964050587,
+   "fitted": 0.5166391922132123
+  }
+ ],
+ "signals": [
+  {
+   "id": "intro_made",
+   "real": true,
+   "kept": 0.94
+  },
+  {
+   "id": "more_seats",
+   "real": true,
+   "kept": 0.95
+  },
+  {
+   "id": "has_tool",
+   "real": true,
+   "kept": 0.91
+  },
+  {
+   "id": "team_quiet",
+   "real": true,
+   "kept": 0.99
+  },
+  {
+   "id": "demo_seen",
+   "real": false,
+   "kept": 0.06
+  },
+  {
+   "id": "roadmap_asked",
+   "real": false,
+   "kept": 0.07
+  },
+  {
+   "id": "rep_upbeat",
+   "real": false,
+   "kept": 0.05
+  }
+ ],
+ "real_kept": 0.9475,
+ "false_kept": 0.06,
+ "by_size": [
+  {
+   "deals": 800,
+   "coverage": 0.803125,
+   "beats_stage": 0.99,
+   "beats_expert": 0.65,
+   "real_kept": 0.5225,
+   "false_kept": 0.08
+  },
+  {
+   "deals": 2400,
+   "coverage": 0.77875,
+   "beats_stage": 1.0,
+   "beats_expert": 0.97,
+   "real_kept": 0.9475,
+   "false_kept": 0.06
+  }
+ ]
+}

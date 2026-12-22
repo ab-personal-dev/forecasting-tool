@@ -1,0 +1,17 @@
+item,state,low,likely,high
+budget,confirmed,28,36,45
+budget,missing,8,13,20
+authority,confirmed,25.5,29,34
+authority,missing,12,17,23
+need,confirmed,28,35,43
+need,missing,8,13,20
+timeline,confirmed,26,31,37
+timeline,missing,12,17,23
+econ_buyer,confirmed,34,45,56
+econ_buyer,missing,6,11,17
+champion,confirmed,29,37,46
+champion,missing,9,14,20
+poc,confirmed,40,52,64
+poc,missing,4,8,14
+quoted,confirmed,42,55,67
+quoted,missing,4,8,14

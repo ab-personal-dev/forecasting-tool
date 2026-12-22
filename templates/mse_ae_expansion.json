@@ -1,0 +1,19 @@
+{
+  "extends": "generic_expansion",
+  "id": "mse_ae_expansion",
+  "stages_from": "mse_ae_renewal",
+  "synthetic_note": "Customers are fictional. Amounts and purchase rates are assumptions, not figures from any company.",
+  "kinds": { "more_products": "More products, current leader", "new_unit": "New function or business unit" },
+  "items": {
+    "need": { "confirmed": "This leader named an initiative they want help with.", "ask": "Which decision this year would you most want a second opinion on?" },
+    "champion": { "name": "Champion in this function", "ask": "Which of your peers faces a decision like yours, and would you introduce us?" },
+    "poc": { "name": "Expansion value session", "confirmed": "The session answered what this leader needed.", "missing": "The session fell short.", "ask": "What would you need to walk away with from a session to add this?" }
+  },
+  "signals": {
+    "new_unit": { "name": "New function or business unit" },
+    "intro_made": { "examples": ["CIO introduced us to the CFO.", "She connected me with the head of HR."] },
+    "has_tool": { "name": "Function already uses another adviser", "examples": ["That function already uses another adviser."] },
+    "demo_seen": { "name": "Other function saw a walkthrough", "phrases": ["(watched|attended|joined) (the |a |our )?(demo|walkthrough)"], "examples": ["Two directors attended the walkthrough."] }
+  },
+  "decoy_note": "\"Other function saw a walkthrough\" looks strong at first glance because walkthroughs mostly happen in the POC stage, after weak expansions have dropped out."
+}
